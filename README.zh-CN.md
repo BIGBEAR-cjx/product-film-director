@@ -13,7 +13,7 @@
 
 ## 快速开始
 
-在产品项目根目录运行以下命令，需要 Node.js 和 Git。[分镜策划](references/direction.md)无需安装视频渲染工具。
+点击复制按钮，在产品项目根目录运行完整命令。需要 Node.js 和 Git。[分镜策划](references/direction.md)无需安装视频渲染工具。
 
 ```sh
 npx skills add BIGBEAR-cjx/product-film-director
@@ -24,9 +24,10 @@ npx skills add BIGBEAR-cjx/product-film-director
 **打开新会话，复制这段话试用。** Codex 用 `$product-film-director`，Claude Code 用 `/product-film-director`。
 
 ```text
-使用 product-film-director 阅读当前项目。
-选一个真实用户任务，写出三个不同的开场，
-推荐一个招牌转场，并说明原因。暂不渲染。
+使用 product-film-director
+阅读项目，选一个用户任务。
+给出三个开场和一个转场，
+说明推荐理由。暂不渲染。
 ```
 
 看到基于你产品真实功能的开场和转场建议，就可以继续做分镜。若 Agent 没有识别技能，请检查目录中是否包含 SKILL.md，再显式调用一次。
@@ -101,25 +102,29 @@ https://github.com/user-attachments/assets/c9f996e3-a377-4708-8838-79c2a59e1186
 **从零做一支宣传片**
 
 ```text
-使用 product-film-director 为当前产品制作一支
-60–75 秒的中文宣传片。先给三个创意方向，
-等我选定后，先试做最难的 15 秒。
+使用 product-film-director
+为产品制作 60–75 秒中文片。
+先给出三个创意方向，
+等我选定后试做最难的 15 秒。
 ```
 
 **从公开网址策划**
 
 ```text
-使用 product-film-director 分析 https://example.com
-面向海外用户，设计一支英文发布片。
-核对品牌与真实功能，列出还需要的素材。
+使用 product-film-director
+分析 https://example.com
+面向海外用户策划英文发布片。
+核对品牌与功能，列出所需素材。
 ```
 
 **改进已有影片**
 
 ```text
-使用 product-film-director 复看我提供的影片。
-按时间点分析运镜、转场、音乐和叙事，
-基于可编辑工程另存一版，逐帧检查后再交付。
+使用 product-film-director
+复看我提供的影片。
+按时间点分析运镜、转场、
+音乐和叙事。用源工程另存一版，
+逐帧检查后再交付。
 ```
 
 ## 使用条件与常见问题

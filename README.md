@@ -13,7 +13,7 @@
 
 ## Quick start
 
-Run this in your product repo with Node.js and Git. You can [plan a film](references/direction.md) before installing any video tools.
+Copy the full command and run it in your product repo with Node.js and Git. You can [plan a film](references/direction.md) before installing any video tools.
 
 ```sh
 npx skills add BIGBEAR-cjx/product-film-director
@@ -24,10 +24,12 @@ Choose your agent and scope if prompted. Add `-g` to install across projects. Pr
 **Start a new session and try this prompt.** Invoke the skill with `$product-film-director` in Codex or `/product-film-director` in Claude Code.
 
 ```text
-Use product-film-director to read this project.
-Pick a real workflow. Pitch three openings
-and one signature transition. Explain your pick.
-Stop before rendering.
+Use product-film-director to
+read this project. Pick a
+real workflow. Pitch three
+openings and one signature
+transition. Explain your
+pick. Stop before rendering.
 ```
 
 Look for three openings grounded in your product. If the agent misses the skill, check the installed folder for SKILL.md and invoke it by name.
@@ -102,27 +104,35 @@ For an expense app, follow $84.20 from the receipt into the claim and on to appr
 **Start a launch film**
 
 ```text
-Use product-film-director to create a 60–75 second
-English launch film for this product. Pitch three
-directions. Wait for my pick, then animate the
+Use product-film-director to
+create a 60–75 second English
+launch film for this product.
+Pitch three directions. Wait
+for my pick, then animate the
 hardest 15 seconds first.
 ```
 
 **Plan from a website**
 
 ```text
-Use product-film-director to study https://example.com
-and plan a launch film for new users. Verify the
-brand and workflow. List any assets you still need.
+Use product-film-director to
+study https://example.com and
+plan a launch film for new
+users. Verify the brand and
+workflow. List any assets you
+still need.
 ```
 
 **Improve an existing video**
 
 ```text
-Use product-film-director to review my cut.
-Give timestamped notes on camera moves, transitions,
-music and story. Edit a copy of the source project,
-then check every frame before delivery.
+Use product-film-director to
+review my cut. Give
+timestamped notes on camera
+moves, transitions, music and
+story. Edit a copy of the
+source project, then check
+every frame before delivery.
 ```
 
 ## Requirements and FAQ
