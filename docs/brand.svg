@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="116" viewBox="0 0 840 116" font-family="Arial, Helvetica, sans-serif"><title>Product Film Director</title>
+<rect width="840" height="116" rx="14" fill="#191d26"/>
+<g transform="translate(104 27) scale(.73)"><g fill="none" stroke="#ffda54" stroke-width="7"><path d="M27 5H5V27M85 5H107V27M107 58V80H85M27 80H5V58"/><path d="M45 25L73 42.5L45 60Z" fill="#ffda54" stroke-linejoin="round"/></g></g>
+<text fill="#fffaf0" font-weight="700" font-size="54" letter-spacing="-2" x="211" y="77">Product Film <tspan fill="#ffda54">Director</tspan></text></svg>

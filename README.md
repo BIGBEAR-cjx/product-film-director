@@ -1,18 +1,58 @@
-# Product Film Director
+<p align="center">
+  <img src="docs/brand.svg" alt="Product Film Director" width="720">
+</p>
 
-**An Agent Skill for turning real product workflows into launch films, from the first storyboard to frame-by-frame flicker checks.**
+<h1 align="center">Give your AI agent a film director.</h1>
+<p align="center">Turn a product workflow into a launch film. Test the hardest 15 seconds first. Check every frame before delivery.</p>
+<p align="center"><img src="docs/capabilities.svg" alt="Agent Skills · Remotion · 4K Export · Frame QA · MIT" width="450"></p>
+<p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="#quick-start">Quick start</a> · <a href="#films">Films</a> · <a href="#frame-checks">Frame checks</a></p>
 
-[简体中文](README.zh-CN.md) · [EviHire](#evihire) · [EasyReferral](#easyreferral) · [Install](#install) · [MIT](LICENSE)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/401a187e-d754-4553-8632-e0f3aedaef98" width="720" height="406" alt="12-second silent reel showing a profile detail moving into an email and a paper plane tracing a referral">
+</p>
 
-![12-second silent reel showing a code contribution moving into an email, a paper plane tracing a referral and a candidate waving on a call.](https://github.com/user-attachments/assets/3548a534-ef3c-4ef2-b0f2-6d545535af0c)
+## Quick start
 
-## Featured films
+Run this in your product repo with Node.js and Git. You can [plan a film](references/direction.md) before installing any video tools.
 
-Two recruiting products, two visual styles. Press play and unmute to hear the original scores and the sound of each interaction.
+```sh
+npx skills add BIGBEAR-cjx/product-film-director
+```
+
+Choose your agent and scope if prompted. Add `-g` to install across projects. Prefer a ZIP? [Download v1.1.0](https://github.com/BIGBEAR-cjx/product-film-director/releases/download/v1.1.0/product-film-director.zip) and place the extracted folder in your [agent’s skills directory](#installation-options).
+
+**Start a new session and try this prompt.** Invoke the skill with `$product-film-director` in Codex or `/product-film-director` in Claude Code.
+
+```text
+Use product-film-director to read this project.
+Pick a real workflow. Pitch three openings
+and one signature transition. Explain your pick.
+Stop before rendering.
+```
+
+Look for three openings grounded in your product. If the agent misses the skill, check the installed folder for SKILL.md and invoke it by name.
+
+## Why use it?
+
+- **Show what changes for the user.** Follow one task from problem to outcome. Give each product its own visual language.
+- **Test the hardest shot first.** Try 15 seconds of camera movement, typography and character animation before committing to the full cut.
+- **Make motion feel real.** Share frame numbers between keystrokes and sounds, ease into clicks and leave a beat for the result.
+- **Catch missing frames before release.** Render twice, redraw discrepancies and check the decoded MP4.
+
+### Same skill. Different stories.
+
+| [EviHire](#evihire) | [EasyReferral](#easyreferral) |
+| :---: | :---: |
+| ![Code contribution → outreach email](https://github.com/user-attachments/assets/a1a06ba1-8388-496c-949f-f7d3df47c5f8) | ![Paper plane → referral milestones](https://github.com/user-attachments/assets/7fa1d95f-e71a-4058-a659-4248b86ffc2b) |
+| Code contribution → outreach email | Paper plane → referral milestones |
+
+## Films
+
+Press play and unmute for the original scores and sound design. [Showcase and 4K masters](https://github.com/BIGBEAR-cjx/product-film-director/releases/tag/showcase-v1)
 
 ### EviHire
 
-**English · 71 seconds · UI and character animation** · [Showcase](https://github.com/BIGBEAR-cjx/product-film-director/releases/tag/showcase-v1) · [Download 4K](https://github.com/BIGBEAR-cjx/product-film-director/releases/download/showcase-v1/EviHire-4K.mp4)
+**English · 71 seconds · UI and character animation** · [Download 4K](https://github.com/BIGBEAR-cjx/product-film-director/releases/download/showcase-v1/EviHire-4K.mp4)
 
 A hiring brief leads to a video interview. Watch **00:34** as a code contribution travels from the candidate’s profile into an email, giving the recruiter a specific reason to reach out.
 
@@ -20,7 +60,7 @@ https://github.com/user-attachments/assets/c9f996e3-a377-4708-8838-79c2a59e1186
 
 ### EasyReferral
 
-**Chinese · 69.5 seconds · Illustrated motion** · [Showcase](https://github.com/BIGBEAR-cjx/product-film-director/releases/tag/showcase-v1) · [Download 4K](https://github.com/BIGBEAR-cjx/product-film-director/releases/download/showcase-v1/EasyReferral-4K.mp4)
+**Chinese · 69.5 seconds · Illustrated motion** · [Download 4K](https://github.com/BIGBEAR-cjx/product-film-director/releases/download/showcase-v1/EasyReferral-4K.mp4)
 
 “I got the job!” takes us back three weeks to a link in a group chat. At **00:41**, a yellow label carries the candidate’s project experience into the referral email, answering the employer’s opening question.
 
@@ -28,48 +68,93 @@ https://github.com/user-attachments/assets/456c0bca-087b-4c57-b66a-50655829b0f1
 
 *These films informed the design of this skill. They use fictional characters and scenarios. Installing the skill does not download the videos.*
 
-## How the story works
+## Frame checks
 
-Product Film Director is an [Agent Skill](https://agentskills.io/specification) for founders, designers and developers making software demos. It guides your agent through the story, camera moves, sound cues and edits. The included Remotion tools can render an existing composition, check the exported MP4 and flag frames that need review.
+**One bad frame is enough.** At 30 fps, a missing avatar can disappear and return in 33 milliseconds. Sampling once a second can miss it.
 
-![Storyboard example. The same highlighted $84.20 moves from a receipt to an expense claim and then to an approval record.](docs/storyboard.svg)
+![Missing avatar, controls and experience details on the left. The same frames after repair on the right.](https://github.com/user-attachments/assets/a827b9e8-e33a-4f3b-b303-d942b014a1f3)
 
-**One amount, three shots.** In this storyboard for an expense app, the camera follows $84.20 from the receipt into the claim. When approval arrives, the viewer already knows which expense cleared. The same principle works with a line of code, a booking or a customer request.
+*Early cut, before (left) and after (right). Compare each row at the same timestamp.*
 
-## What you get
+| One EasyReferral V2 export at 1080p | Result |
+| --- | ---: |
+| Independent renders | 2 |
+| Frame pairs compared | 2,085 |
+| Initial mismatches redrawn | 27 |
+| Unresolved mismatches after review | 0 |
 
-| Start with | Ask your agent to | Get |
-| --- | --- | --- |
-| A product repo or public demo | Verify one user journey and find the moment that proves its value | Creative directions and a shot-by-shot storyboard |
-| A storyboard | Animate the hardest 15 seconds first | A test of the transition, cursor, typing and sound before committing to a full film |
-| A rough cut | Review where viewers lose the thread | Timestamped edits for pacing, camera movement and continuity |
-| An approved Remotion project | Render at the target resolution and check every frame | An MP4 and two JSON reports when checks pass |
+A separate 4K export disagreed at just one frame, number 217. A fresh render confirmed the intact image before encoding. These are production examples, not a detection-rate estimate.
 
-Planning needs only an agent that can read the guides. Producing a film also requires access to the project, tools and assets. The guides are in Simplified Chinese. Request the output language you want.
+**Render twice → Compare PNGs → Redraw → Encode → Decode and check.** Each frame needs two identical valid results. The tools allow four fresh attempts and never substitute a neighboring frame. After encoding, a three-frame check flags changes that immediately reverse. Suspect exports stay in `candidate.mp4` for review.
 
-## Install
+Both passes can repeat a mistake, and downscaled grayscale checks can miss subtle color changes. Watch the final cut before delivery. [Read the verification guide](references/quality.md)
 
-Choose **one** location per agent. These shell commands install the skill for your user account. If the destination already exists, preserve local edits before updating.
+## How it works
 
-**Codex, Gemini CLI, OpenCode and GitHub Copilot** can share this directory in local environments that support it.
+**Understand → Direct → Storyboard → Animate → Refine → Deliver**
+
+![The same highlighted amount travels from a receipt to an expense claim and then to approval.](docs/storyboard.svg)
+
+For an expense app, follow $84.20 from the receipt into the claim and on to approval. For your product, the thread might be a line of code, a booking or a customer request.
+
+## Prompts to try
+
+**Start a launch film**
+
+```text
+Use product-film-director to create a 60–75 second
+English launch film for this product. Pitch three
+directions. Wait for my pick, then animate the
+hardest 15 seconds first.
+```
+
+**Plan from a website**
+
+```text
+Use product-film-director to study https://example.com
+and plan a launch film for new users. Verify the
+brand and workflow. List any assets you still need.
+```
+
+**Improve an existing video**
+
+```text
+Use product-film-director to review my cut.
+Give timestamped notes on camera moves, transitions,
+music and story. Edit a copy of the source project,
+then check every frame before delivery.
+```
+
+## Requirements and FAQ
+
+**Can I render right after installing?** Planning needs an agent that can read the guides and your product materials. Production also needs assets, an editable project and command execution. The optional renderer takes an existing Remotion composition and outputs `film.mp4`, `frames.json` and `qa.json` when checks pass.
+
+**What does it cost?** The skill is free under MIT. Models, media generation and third-party tools may carry separate fees. You can supply your own authorized assets.
+
+**Only have a video?** An agent with video support can review it by timestamp. Precise UI edits and native 4K rendering usually need the source project. The guides are in Simplified Chinese. Request your preferred output language.
+
+## Installation options
+
+[Skills CLI](https://github.com/vercel-labs/skills) behavior varies by client, version and permissions. Other agents can read [SKILL.md](SKILL.md) and its linked guides directly.
+
+<details>
+<summary>Manual install and updates</summary>
+
+Choose one new directory. Preserve local changes before updating an existing copy.
 
 ```sh
+# Codex / Gemini CLI / OpenCode / GitHub Copilot
 S="$HOME/.agents/skills/product-film-director"
+
+# Claude Code
+# S="$HOME/.claude/skills/product-film-director"
+
 git clone https://github.com/BIGBEAR-cjx/product-film-director.git "$S"
 ```
 
-**Claude Code** uses a separate personal directory.
+For a clean Git clone, update with `git -C "$S" pull --ff-only`
 
-```sh
-S="$HOME/.claude/skills/product-film-director"
-git clone https://github.com/BIGBEAR-cjx/product-film-director.git "$S"
-```
-
-Start a new session in your product project. Use `$product-film-director` in Codex or `/product-film-director` in Claude Code. Other clients can select skills from a task description.
-
-> Use product-film-director to plan a 60-second launch film in English. Check the real workflow, pitch three openings and show how one visual detail could connect the shots. Stop at the storyboard.
-
-**Other agents:** If your tool can read files, point it to [SKILL.md](SKILL.md) and its linked guides. Keep the directory intact. File access alone does not give the agent a terminal, a browser or audio generation.
+</details>
 
 <details>
 <summary>Compatibility and official installation paths</summary>
@@ -82,34 +167,24 @@ Start a new session in your product project. Use `$product-film-director` in Cod
 | [OpenCode](https://opencode.ai/docs/skills/) | <code>~/.agents/skills/</code> or <code>~/.claude/skills/</code> |
 | [GitHub Copilot](https://docs.github.com/en/copilot/concepts/customizations/agent-skills) | <code>~/.agents/skills/</code> or <code>~/.copilot/skills/</code> |
 
-Local discovery was tested in Codex CLI. Other entries reflect the linked documentation. Client versions, permissions and cloud environments differ. The Python and Node scripts run independently of the agent.
+Tested Codex CLI discovery and installation to the Claude Code directory. Other paths follow the linked documentation. Client versions, permissions and cloud environments differ. The Python and Node scripts run independently of the agent.
 
 </details>
-
-## How the flicker checks work
-
-At 30 fps, a missing avatar can disappear and return in **33 milliseconds**. Sampling one frame per second can miss it entirely.
-
-In one 69.5-second 4K export, two independent renders disagreed on **one of 2,085 frames**. Frame 217 had a missing region. A fresh render matched the intact frame before encoding. This is a production example, not a detection-rate estimate.
-
-1. **Render twice.** Separate browser runs produce two lossless PNG sequences.
-2. **Redraw only disputed frames.** Missing, corrupt, transparent or differing frames get up to four fresh attempts. Each frame needs two identical valid results. A neighboring frame is never substituted.
-3. **Check the MP4.** Decode every frame, compare it with the checked source and look for changes that reverse one frame later. A flagged encode stays in `candidate.mp4` for inspection.
-
-The last check uses downscaled grayscale images. Tiny defects, color-only changes and consistent mistakes can escape detection. Review flagged moments and watch the final cut at normal speed.
 
 <details>
 <summary>Run the optional renderer and regression tests</summary>
 
 Use a trusted React project with matching versions of <code>remotion</code>, <code>@remotion/bundler</code> and <code>@remotion/renderer</code>. You also need Python 3.10+, Node.js, Chrome, FFmpeg with libx264 and ffprobe. Tested on macOS with Node 24 and Remotion 4.0.551. Set <code>CHROME</code> to the browser executable if needed.
 
-Keep <code>S</code> set to your installation path. Run from your film project, replacing the entry, composition ID and mix. Choose a new output directory with space for three PNG sequences.
+Set <code>S</code> to the actual skill directory from the film project root. Run from your film project, replacing the entry, composition ID and mix. Choose a new output directory with space for three PNG sequences.
 
 ```sh
+S="$PWD/.agents/skills/product-film-director"
 python3 -m venv "$S/.venv"
-"$S/.venv/bin/python" -m pip install -r "$S/requirements.txt"
-"$S/.venv/bin/python" "$S/scripts/test_film.py" -v
-"$S/.venv/bin/python" "$S/scripts/film.py" film.jsx Launch render/v1 --audio mix.wav
+PY="$S/.venv/bin/python"
+"$PY" -m pip install -r "$S/requirements.txt"
+"$PY" "$S/scripts/test_film.py" -v
+"$PY" "$S/scripts/film.py" film.jsx Launch render/v1 --audio mix.wav
 ```
 
 **Omitting `--audio` produces a silent film**, even if the composition has sound. Supply a finished, full-length mix. The renderer expects opaque, constant-frame-rate SDR footage.
@@ -117,7 +192,7 @@ python3 -m venv "$S/.venv"
 To render a 1920 × 1080 composition at 3840 × 2160 with the approved cut's AAC track and identical timeline, run
 
 ```sh
-"$S/.venv/bin/python" "$S/scripts/film.py" film.jsx Launch render/v1-4k \
+"$PY" "$S/scripts/film.py" film.jsx Launch render/v1-4k \
   --scale 2 --audio render/v1/film.mp4 --reference render/v1/film.mp4
 ```
 
@@ -125,4 +200,4 @@ Successful outputs include `film.mp4`, `frames.json` and `qa.json`. Bring your o
 
 </details>
 
-[Directing guide](references/direction.md) · [Motion and sound](references/motion.md) · [Render checks](references/quality.md)
+[Directing guide](references/direction.md) · [Motion and sound](references/motion.md) · [MIT License](LICENSE)
