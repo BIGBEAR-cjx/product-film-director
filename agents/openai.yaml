@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Film Director"
+  short_description: "从产品故事、分镜和音画同步到逐帧防闪烁校验与 4K 导出"
+  default_prompt: "用 $product-film-director 为当前产品制作宣传片，先核实真实功能并设计招牌镜头，交付前执行双重渲染和防闪烁检查。"
