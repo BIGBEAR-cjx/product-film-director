@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="320" viewBox="0 0 1140 320" fill="none">
+  <title>One amount across three shots</title>
+  <desc>A highlighted $84.20 moves from a receipt to an expense claim and then to an approval record.</desc>
+  <defs>
+    <g id="amount">
+      <rect width="146" height="54" rx="4" fill="#ffda54"/>
+      <text x="73" y="38" text-anchor="middle" fill="#191c23" font-size="34" font-weight="700">$84.20</text>
+    </g>
+    <g id="arrow" stroke="#181c25" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <circle r="23" fill="#ffda54" stroke-width="3"/><path d="M-9 0H9M2 -7L9 0L2 7"/>
+    </g>
+  </defs>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect width="1140" height="320" rx="18" fill="#191d26"/>
+    <rect x="14" y="14" width="364" height="292" rx="10" fill="#fff6e5"/>
+    <rect x="388" y="14" width="364" height="292" rx="10" fill="#e1ddff"/>
+    <rect x="762" y="14" width="364" height="292" rx="10" fill="#cdf2df"/>
+    <g fill="#191d26" font-size="18" font-weight="700" letter-spacing="2">
+      <text x="38" y="49">01   /   RECEIPT</text>
+      <text x="412" y="49">02   /   CLAIM</text>
+      <text x="786" y="49">03   /   APPROVAL</text>
+    </g>
+    <g transform="rotate(-7 194 176)">
+      <path d="M89 78H310V273L294 263L278 273L262 263L246 273L230 263L214 273L198 263L182 273L166 263L150 273L134 263L118 273L102 263L89 273Z" fill="#191d26"/>
+      <path d="M82 71H303V266L287 256L271 266L255 256L239 266L223 256L207 266L191 256L175 266L159 256L143 266L127 256L111 266L95 256L82 266Z" fill="white" stroke="#191d26" stroke-width="3"/>
+      <path d="M106 102H195M106 124H150M241 124H280" stroke="#575969" stroke-width="8"/>
+      <path d="M106 149H280" stroke="#797986" stroke-width="3" stroke-dasharray="6 6"/>
+      <use href="#amount" x="120" y="173"/>
+    </g>
+    <rect x="430" y="90" width="293" height="177" rx="11" fill="#191d26"/>
+    <rect x="423" y="83" width="293" height="177" rx="11" fill="white" stroke="#191d26" stroke-width="3"/>
+    <path d="M425 125H715" stroke="#191d26" stroke-width="3"/>
+    <g fill="#191d26"><circle cx="447" cy="104" r="5"/><circle cx="465" cy="104" r="5"/><circle cx="483" cy="104" r="5"/></g>
+    <text x="449" y="161" fill="#404352" font-size="20" font-weight="600">Travel expense</text>
+    <use href="#amount" x="449" y="178"/>
+    <rect x="628" y="178" width="58" height="54" rx="6" fill="#191d26"/>
+    <path d="M645 205H669M659 195L669 205L659 215" stroke="white" stroke-width="4"/>
+    <path d="M671 217L681 258L690 243L708 240Z" fill="#191d26" stroke="white" stroke-width="3"/>
+    <circle cx="944" cy="125" r="48" fill="#191d26"/>
+    <path d="M922 124L939 141L969 108" stroke="#cdf2df" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M876 93L862 83M865 122H846M1013 93L1027 83M1024 122H1043" stroke="#191d26" stroke-width="4"/>
+    <use href="#amount" x="871" y="190"/>
+    <text x="944" y="273" text-anchor="middle" font-weight="700" font-size="22" fill="#191d26">Approved</text>
+    <use href="#arrow" x="383" y="170"/><use href="#arrow" x="757" y="170"/>
+  </g>
+</svg>

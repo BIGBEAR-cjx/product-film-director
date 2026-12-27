@@ -19,7 +19,8 @@
 下面的 S 指向本 Skill 实际目录。入口文件、合成 ID、音频和输出名均需换成项目实际值。音轨需与画面等长，AAC 直接复制，其余转 AAC。--reference 只适合时间线和画面内容相同的获批版本。--scale 2 用于 1920 × 1080 合成输出 3840 × 2160。
 
 ```sh
-S="${CODEX_HOME:-$HOME/.codex}/skills/product-film-director"
+# 若按 README 安装到其他目录，请把 S 设为实际路径。
+S="$HOME/.agents/skills/product-film-director"
 python "$S/scripts/film.py" film.jsx Launch render/rev1 --audio mix.wav
 python "$S/scripts/film.py" film.jsx Launch render/rev1-4k --scale 2 --audio render/rev1/film.mp4 --reference render/rev1/film.mp4
 ```
