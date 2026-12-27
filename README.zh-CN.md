@@ -1,8 +1,34 @@
 # Product Film Director
 
-**让 AI Agent 把一次真实的产品操作讲成一支宣传片，交付前再逐帧排查闪烁。**
+**让 AI Agent 把真实产品流程拍成一支宣传片，从分镜设计到逐帧防闪烁检查。**
 
-[English](README.md) · [安装](#安装) · [防闪烁机制](#防闪烁机制) · [MIT 许可](LICENSE)
+[English](README.md) · [EasyReferral](#easyreferral) · [EviHire](#evihire) · [安装](#安装) · [MIT 许可](LICENSE)
+
+![12 秒无声精选。项目经历进入推荐邮件，纸飞机飞过内推台账，候选人在面试中挥手。](https://github.com/user-attachments/assets/3548a534-ef3c-4ef2-b0f2-6d545535af0c)
+
+## 完整作品
+
+两支作品使用同一套导演方法，分别用插画和写实风格讲述招聘故事。点击播放，打开声音听原创配乐与交互音效。
+
+### EasyReferral
+
+**中文 · 69.5 秒 · 插画动画** · [作品页](https://github.com/BIGBEAR-cjx/product-film-director/releases/tag/showcase-v1) · [下载 4K](https://github.com/BIGBEAR-cjx/product-film-director/releases/download/showcase-v1/EasyReferral-4K.mp4)
+
+从「我入职啦！」倒回三周前。留意 **00:41**，黄色标签从推荐包飞进邮件，带着林夏的项目经历回答了雇主开场的问题。
+
+https://github.com/user-attachments/assets/456c0bca-087b-4c57-b66a-50655829b0f1
+
+### EviHire
+
+**英文 · 71 秒 · 产品界面与人物动画** · [作品页](https://github.com/BIGBEAR-cjx/product-film-director/releases/tag/showcase-v1) · [下载 4K](https://github.com/BIGBEAR-cjx/product-film-director/releases/download/showcase-v1/EviHire-4K.mp4)
+
+一句招聘需求，最后变成一次视频面试。留意 **00:34**，候选人的代码贡献从证据卡移进邀请邮件，成了联系他的具体理由。
+
+https://github.com/user-attachments/assets/c9f996e3-a377-4708-8838-79c2a59e1186
+
+*这两支作品是提炼本 Skill 的制作案例。人物和业务情节为虚构演示，视频无需随 Skill 下载。*
+
+## 导演方法
 
 这套 [Agent Skill](https://agentskills.io/specification) 面向想自己制作产品宣传片的创始人、设计师和开发者。它指导 Agent 选择故事、设计分镜、安排运镜和声音。已有 Remotion 工程时，还能用随附脚本渲染成片，找出需要复查的异常帧。
 

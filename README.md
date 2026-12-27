@@ -1,8 +1,34 @@
 # Product Film Director
 
-**Turn a real product workflow into a launch film people can follow. Then check every frame before you ship.**
+**An Agent Skill for turning real product workflows into launch films, from the first storyboard to frame-by-frame flicker checks.**
 
-[简体中文](README.zh-CN.md) · [Install](#install) · [Flicker checks](#how-the-flicker-checks-work) · [MIT](LICENSE)
+[简体中文](README.zh-CN.md) · [EviHire](#evihire) · [EasyReferral](#easyreferral) · [Install](#install) · [MIT](LICENSE)
+
+![12-second silent reel showing a code contribution moving into an email, a paper plane tracing a referral and a candidate waving on a call.](https://github.com/user-attachments/assets/3548a534-ef3c-4ef2-b0f2-6d545535af0c)
+
+## Featured films
+
+Two recruiting products, two visual styles. Press play and unmute to hear the original scores and the sound of each interaction.
+
+### EviHire
+
+**English · 71 seconds · UI and character animation** · [Showcase](https://github.com/BIGBEAR-cjx/product-film-director/releases/tag/showcase-v1) · [Download 4K](https://github.com/BIGBEAR-cjx/product-film-director/releases/download/showcase-v1/EviHire-4K.mp4)
+
+A hiring brief leads to a video interview. Watch **00:34** as a code contribution travels from the candidate’s profile into an email, giving the recruiter a specific reason to reach out.
+
+https://github.com/user-attachments/assets/c9f996e3-a377-4708-8838-79c2a59e1186
+
+### EasyReferral
+
+**Chinese · 69.5 seconds · Illustrated motion** · [Showcase](https://github.com/BIGBEAR-cjx/product-film-director/releases/tag/showcase-v1) · [Download 4K](https://github.com/BIGBEAR-cjx/product-film-director/releases/download/showcase-v1/EasyReferral-4K.mp4)
+
+“I got the job!” takes us back three weeks to a link in a group chat. At **00:41**, a yellow label carries the candidate’s project experience into the referral email, answering the employer’s opening question.
+
+https://github.com/user-attachments/assets/456c0bca-087b-4c57-b66a-50655829b0f1
+
+*These films informed the design of this skill. They use fictional characters and scenarios. Installing the skill does not download the videos.*
+
+## How the story works
 
 Product Film Director is an [Agent Skill](https://agentskills.io/specification) for founders, designers and developers making software demos. It guides your agent through the story, camera moves, sound cues and edits. The included Remotion tools can render an existing composition, check the exported MP4 and flag frames that need review.
 
